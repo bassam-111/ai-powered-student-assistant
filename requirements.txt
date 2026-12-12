@@ -1,0 +1,5 @@
+# The core library, CLI and standard-library web server need NO dependencies
+# (Python 3.10+ standard library only). The packages below are only for the
+# optional Flask front end (app.py) and for running the test suite.
+Flask==3.0.3
+pytest==8.2.2
